@@ -5,6 +5,6 @@
 
 Tietoturvallisuuden ja tietosuojan harjoitukset tehdään WMWare-virtaaliympäristössä.
 
+![Verkkoympäristö](https://user-images.githubusercontent.com/101090056/186645781-cf8e70c0-26f1-40f3-a47c-bc25b0ee60c7.png)
 
-![Verkkoympäristö](https://user-images.githubusercontent.com/101090056/186591406-e2de5cd2-7ddf-4146-b754-6ce052feba8a.png)
 
