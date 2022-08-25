@@ -1,10 +1,10 @@
 # Hallinta ja suojautuminen
 
 
-![KyberTA1](https://user-images.githubusercontent.com/101090056/184118032-20d46613-e6d8-4325-bc50-530d6308d0fc.png)
-
-
 ## Virtuaaliympäristö
 
+Tietoturvallisuuden ja tietosuojan harjoitukset tehdään WMWare-virtaaliympäristössä.
 
+
+![Verkkoympäristö](https://user-images.githubusercontent.com/101090056/186591406-e2de5cd2-7ddf-4146-b754-6ce052feba8a.png)
 
