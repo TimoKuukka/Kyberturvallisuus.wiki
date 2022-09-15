@@ -22,3 +22,12 @@ Inkrementaalisvarmistuksessa palautetaan ensin täysvarmistus ja kaikki inkremen
 
 Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata:
 1. Vikasietoisilla levyalijärjestelmillä :arrow_right: **RAID** (Redundant Array of Inexpencive Disks)
+
+:octopus: Lisää RAID järjestelmästä:
+[RAID-tasot wikipediassa](https://en.wikipedia.org/wiki/Standard_RAID_levels)
+
+2. Ryvästämällä palvelimia (clustering): samat tiedo tallenetaan useampaan eri palvelimen muodostamaan ryväkseen eli klusteriin. Tiedot voidaan tallentaa samanaikaisesti tai siten, että päivitys tapahtuu yhteen palvelimeen, josta tiedot kopioidaan muihin palvelimiin (replikointi, replication).
+
+3. Tapahtumakäsittelyä (transactions) tukevia tietokantoja käyttämällä: Tietokantaan tehdyt muutokset (CUD, Create, Update, Delete) kirjoitetaan tietokantatiedoston (database file) lisäksi erilliseen tapahtumalokitiedostoon (transaction log). Joka sijoitetaan eri fyysiselle levylle tai palvelimelle kuin varsinainen tietokanta.
+
+Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrementaalikopiot + häntäloki (tail log).
