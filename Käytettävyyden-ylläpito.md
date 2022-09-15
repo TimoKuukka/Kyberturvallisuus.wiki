@@ -6,11 +6,11 @@ Varmuuskopionnin suunnittelussa huomioitava:
 1. Media, johon varmistetaan: nauhat, levyt, pilvipalvelut
 2. Miten usein varmuuskopiot tehdään, kuinka kauan varmistaminen kestää :arrow_right: varmuuskopiointistrategiat
 
-⭐ Täysvarmistus (full backup): kaikki tiedot varmistetaan ja kaikkien tiedostojen arkistointiatribuutti asetetaan
+⭐ **Täysvarmistus** (full backup): kaikki tiedot varmistetaan ja kaikkien tiedostojen arkistointiatribuutti asetetaan
 <br>
-⭐ Differentiaalivarmistus (diffecential backup): kaikki edellisen täysvarmistuksen jälkeen muuttuneet tiedostot varmistetaan, mutta ei merkitä varmistetuiksi
+⭐ **Differentiaalivarmistus** (diffecential backup): kaikki edellisen täysvarmistuksen jälkeen muuttuneet tiedostot varmistetaan, mutta ei merkitä varmistetuiksi
 <br>
-⭐ Inkrementaalivarmistus (icremental backup): edellisen varmistuksen jälkeen muuttuneet tai lisätyt tiedostot varmistetaan ja merkitään varmistetuiksi
+⭐ **Inkrementaalivarmistus** (icremental backup): edellisen varmistuksen jälkeen muuttuneet tai lisätyt tiedostot varmistetaan ja merkitään varmistetuiksi
 <br>
 
 Palauttaminen:
