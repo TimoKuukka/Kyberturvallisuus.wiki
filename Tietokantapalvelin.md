@@ -24,5 +24,12 @@ Täydellinen konfiguraatio löytyy tästä linkistä:
 ## SQL Server palvelutilit
 Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset:
 
+| Name | Type | Description |
+|---|---|---|
+DBAgent | User
+DBAnalysis | User
+DBIntegration | User
+DBServer | User	
+
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`
