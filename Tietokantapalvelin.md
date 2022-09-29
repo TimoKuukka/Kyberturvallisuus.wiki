@@ -42,4 +42,4 @@ Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, j
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SQL Server | | Domain | Yes | Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any |   
 
-Palomuurisäännöt löytyvät [tästä](https://github.com/TimoKuukka/Kyberturvallisuus/blob/main/docs/FirewallRuleSQL.txt) linkistä.
+Palomuurisäännön asetukset löytyvät [tästä](https://github.com/TimoKuukka/Kyberturvallisuus/blob/main/docs/FirewallRuleSQL.txt) linkistä.
